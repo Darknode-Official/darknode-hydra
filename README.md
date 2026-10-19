@@ -19,7 +19,7 @@ An autonomous multi-agent penetration testing orchestrator built for the Darknod
 ## Architecture
 
 ```
-hydra-engine.js    — 2,773 lines, single-file browser application
+hydra-engine.js    — 2,789 lines, single-file browser application
 ```
 
 The engine runs entirely client-side with no server dependencies. State persists via localStorage.
